@@ -13,6 +13,5 @@
 
 - 🎓 UC Berkeley, Computer Science  
 - 📬 Reach me at **raghav_aggarwal@berkeley.edu**  
-- 🚀 Building **[Proxi](https://proxitest.com)**  
 
 ---
